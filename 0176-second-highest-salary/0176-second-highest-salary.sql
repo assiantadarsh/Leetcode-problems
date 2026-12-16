@@ -1,10 +1,11 @@
 # Write your MySQL query statement below
 
-SELECT MAX(salary) AS SecondHighestSalary
+SELECT max(salary) as SecondHighestSalary
 FROM (
-    SELECT salary ,
-    DENSE_rank() OVER (ORDER BY salary DESC) AS rnk
-    FROM Employee
-) Second
+
+    SELECT salary,
+    DENSE_RANK() OVER(ORDER BY salary desc) as rnk
+    from Employee
+) as second
 
 WHERE rnk = 2;
