@@ -7,6 +7,7 @@
 | [0008-string-to-integer-atoi](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
@@ -54,6 +55,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0066-plus-one) |
@@ -152,6 +154,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0258-add-digits) |
