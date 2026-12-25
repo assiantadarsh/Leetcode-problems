@@ -63,6 +63,7 @@
 | [0204-count-primes](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0412-fizz-buzz) |
@@ -429,4 +430,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/assiantadarsh/Leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
